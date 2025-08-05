@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 14",
+    "price": 799,
+    "quantity": 1
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S22",
+    "price": 749,
+    "quantity": 1
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 7",
+    "price": 699,
+    "quantity": 1
+  }
+]
